@@ -1,0 +1,4 @@
+﻿view,videos,groups,windows,n_Squat,n_Curl,n_Press,n_Ext,seated_press,yaw_median,yaw_p10,yaw_p90,vis12_median,visL_arm_median,visR_arm_median
+front,166,17,4415,41,41,41,43,5,12.9,11.4,15.35,0.8279,0.867751,0.827737
+diagonal,163,17,4150,40,40,40,43,6,28.4,17.26,43.5,0.735004,0.858382,0.578694
+side,139,16,3461,37,36,32,34,5,78.9,66.18,85.0,0.607999,0.774403,0.36966

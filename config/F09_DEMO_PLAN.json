@@ -1,0 +1,19 @@
+{
+  "what": "F09 demo: which stored clips, which stored model results and which parts are shown. Written before rendering.",
+  "output": {"width": 1920, "height": 1080, "fps": 30, "codec": "H.264 (avc1)", "audio": "none",
+             "note": "frames are the 15 Hz analysis ticks of the source, each written twice (30 fps); no speed change"},
+  "normal_rule": "per class the sealed front-view clip with the smallest number (T01..T04); the first 14 s (ticks 0..209)",
+  "failure_rule": "T13 (home, seated press, side view) from 25 s to the end (ticks 375..652) for the official model and, the same part, for the comparison model R seed 2026",
+  "privacy": "face mosaic and blurred background on the displayed picture only; the source files and the stored coordinates are not changed",
+  "scenes": [
+    {"kind": "card", "id": "intro", "seconds": 5.0},
+    {"kind": "clip", "id": "S1", "shot": "T01", "model": "R", "seed": 42, "first_tick": 0, "last_tick": 209, "group": "normal"},
+    {"kind": "clip", "id": "S2", "shot": "T02", "model": "R", "seed": 42, "first_tick": 0, "last_tick": 209, "group": "normal"},
+    {"kind": "clip", "id": "S3", "shot": "T03", "model": "R", "seed": 42, "first_tick": 0, "last_tick": 209, "group": "normal"},
+    {"kind": "clip", "id": "S4", "shot": "T04", "model": "R", "seed": 42, "first_tick": 0, "last_tick": 209, "group": "normal"},
+    {"kind": "card", "id": "fail1", "seconds": 3.0},
+    {"kind": "clip", "id": "S5", "shot": "T13", "model": "R", "seed": 42, "first_tick": 375, "last_tick": 652, "group": "failure_official"},
+    {"kind": "card", "id": "fail2", "seconds": 3.0},
+    {"kind": "clip", "id": "S6", "shot": "T13", "model": "R", "seed": 2026, "first_tick": 375, "last_tick": 652, "group": "failure_comparison"}
+  ]
+}

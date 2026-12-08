@@ -1,0 +1,7 @@
+﻿view,vis_half,median_split,videos,K1_mean_seed_acc,R_mean_seed_acc,G_mean_seed_acc,H_mean_seed_acc,C_mean_seed_acc
+front,low,0.8279,83,0.9478,0.9639,0.9317,0.9679,0.9639
+front,high,0.8279,83,0.9598,0.9679,0.9839,0.9719,0.9558
+diagonal,low,0.735,81,0.9218,0.9053,0.8601,0.9342,0.9218
+diagonal,high,0.735,82,0.9553,0.9715,0.9837,0.9715,0.9797
+side,low,0.608,69,0.8309,0.8454,0.8261,0.8454,0.8551
+side,high,0.608,70,0.8905,0.9048,0.9238,0.9048,0.9

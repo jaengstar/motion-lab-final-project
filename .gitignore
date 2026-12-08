@@ -1,0 +1,18 @@
+# 가상환경, 캐시
+.venv/
+__pycache__/
+.DS_Store
+
+# 영상은 저장소에 올리지 않는다
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.m4v
+*.avi
+*.mkv
+
+# 직접 실행해서 생기는 결과 (좌표, 영상별 예측, 시각화 영상, 다시 학습한 모델)
+results/restricted/
+runs/
+repro_check/

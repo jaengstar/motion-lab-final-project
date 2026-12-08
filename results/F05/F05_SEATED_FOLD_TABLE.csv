@@ -1,0 +1,5 @@
+﻿fold,train,train_groups,val,val_groups,oof,oof_groups,oof_saw_seated_in_train
+1,4,G_023,12,G_011|G_012,0,,False
+2,4,G_023,0,,12,G_011|G_012,True
+3,4,G_023,12,G_011|G_012,0,,False
+4,0,,12,G_011|G_012,4,G_023,False

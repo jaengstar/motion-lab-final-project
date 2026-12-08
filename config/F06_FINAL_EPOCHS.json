@@ -1,0 +1,30 @@
+{
+  "rule": "ceil(median of the four fold-wise first-max internal-validation epochs), same seed",
+  "source": "runs/<M>-F<f>-S<s>/oof.json best_epoch (F04/F05)",
+  "official": {
+    "model": "R",
+    "seed": 42
+  },
+  "epochs": {
+    "K1": {
+      "42": 20,
+      "123": 10,
+      "2026": 10
+    },
+    "R": {
+      "42": 5,
+      "123": 12,
+      "2026": 8
+    },
+    "G": {
+      "42": 28,
+      "123": 18,
+      "2026": 24
+    },
+    "H": {
+      "42": 14,
+      "123": 10,
+      "2026": 19
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+ "what": "Extra facts about the one official run, aggregate only. Computed from the run folder after the run; the run was not repeated.",
+ "window_level": {
+  "G-S123": {
+   "correct": 843,
+   "windows": 988,
+   "accuracy": 0.8532
+  },
+  "G-S2026": {
+   "correct": 978,
+   "windows": 988,
+   "accuracy": 0.9899
+  },
+  "G-S42": {
+   "correct": 970,
+   "windows": 988,
+   "accuracy": 0.9818
+  },
+  "H-S123": {
+   "correct": 953,
+   "windows": 988,
+   "accuracy": 0.9646
+  },
+  "H-S2026": {
+   "correct": 976,
+   "windows": 988,
+   "accuracy": 0.9879
+  },
+  "H-S42": {
+   "correct": 980,
+   "windows": 988,
+   "accuracy": 0.9919
+  },
+  "K1-S123": {
+   "correct": 963,
+   "windows": 988,
+   "accuracy": 0.9747
+  },
+  "K1-S2026": {
+   "correct": 952,
+   "windows": 988,
+   "accuracy": 0.9636
+  },
+  "K1-S42": {
+   "correct": 968,
+   "windows": 988,
+   "accuracy": 0.9798
+  },
+  "R-S123": {
+   "correct": 980,
+   "windows": 988,
+   "accuracy": 0.9919
+  },
+  "R-S2026": {
+   "correct": 951,
+   "windows": 988,
+   "accuracy": 0.9626
+  },
+  "R-S42": {
+   "correct": 985,
+   "windows": 988,
+   "accuracy": 0.997
+  }
+ },
+ "window_level_note": "A window is 2 s of one video; windows of one video are not independent. Shown to see where a model wavers, not as a test size.",
+ "official_R_S42_wrong_windows": [
+  {
+   "place": "HOME",
+   "condition": "seated Shoulder Press",
+   "view": "side",
+   "predicted": "Squat",
+   "windows": 3
+  }
+ ],
+ "wrong_video_judgments": {
+  "count": 5,
+  "of": 360,
+  "rows": [
+   {
+    "model": "G",
+    "seed": 123,
+    "place": "HOME",
+    "condition": "seated Shoulder Press",
+    "view": "diagonal",
+    "predicted": "Squat",
+    "mean_probability_of_prediction": 0.526,
+    "mean_probability_of_true_class": 0.459
+   },
+   {
+    "model": "R",
+    "seed": 2026,
+    "place": "HOME",
+    "condition": "seated Shoulder Press",
+    "view": "side",
+    "predicted": "Squat",
+    "mean_probability_of_prediction": 0.607,
+    "mean_probability_of_true_class": 0.391
+   },
+   {
+    "model": "G",
+    "seed": 123,
+    "place": "HOME",
+    "condition": "seated Shoulder Press",
+    "view": "side",
+    "predicted": "Squat",
+    "mean_probability_of_prediction": 0.5,
+    "mean_probability_of_true_class": 0.456
+   },
+   {
+    "model": "G",
+    "seed": 123,
+    "place": "GYM",
+    "condition": "standing Shoulder Press",
+    "view": "side",
+    "predicted": "Squat",
+    "mean_probability_of_prediction": 0.591,
+    "mean_probability_of_true_class": 0.386
+   },
+   {
+    "model": "G",
+    "seed": 123,
+    "place": "GYM",
+    "condition": "seated Shoulder Press",
+    "view": "side",
+    "predicted": "Squat",
+    "mean_probability_of_prediction": 0.695,
+    "mean_probability_of_true_class": 0.278
+   }
+  ]
+ },
+ "official_R_S42_confidence": {
+  "videos_with_mean_probability_at_least_0_99": 26,
+  "lowest": [
+   {
+    "place": "HOME",
+    "condition": "seated Shoulder Press",
+    "view": "side",
+    "mean_probability": 0.906
+   },
+   {
+    "place": "GYM",
+    "condition": "Bicep Curl",
+    "view": "side",
+    "mean_probability": 0.932
+   },
+   {
+    "place": "GYM",
+    "condition": "Triceps Ext.",
+    "view": "side",
+    "mean_probability": 0.98
+   },
+   {
+    "place": "HOME",
+    "condition": "Triceps Ext.",
+    "view": "side",
+    "mean_probability": 0.984
+   }
+  ]
+ },
+ "visibility_of_12_main_joints_mean": {
+  "front": {
+   "mean": 0.821,
+   "min": 0.522,
+   "videos": 10
+  },
+  "HOME": {
+   "mean": 0.725,
+   "min": 0.572,
+   "videos": 15
+  },
+  "diagonal": {
+   "mean": 0.799,
+   "min": 0.572,
+   "videos": 10
+  },
+  "side": {
+   "mean": 0.598,
+   "min": 0.517,
+   "videos": 10
+  },
+  "GYM": {
+   "mean": 0.753,
+   "min": 0.517,
+   "videos": 15
+  }
+ },
+ "detection": {
+  "sampled_ticks": 15475,
+  "detected": 15475,
+  "windows_per_model": 988
+ },
+ "name_independence_check": {
+  "what": "the extracted coordinates were copied under neutral shuffled names (CLIP_01..30) and passed through the same infer command; not a second evaluation: same coordinates, same 12 models",
+  "judgments": 360,
+  "same_prediction_as_official": 360,
+  "largest_probability_difference": 0.0
+ },
+ "label_eye_check": {
+  "by": "Claude Code",
+  "when": "after sealing and after the official run",
+  "frames_per_clip": 5,
+  "clips": 30,
+  "positions": "first frame, 4 %, 50 %, 94 % and the end of each clip",
+  "seen": "in all 150 frames the exercise and the camera view match the file name; no frame shows another exercise, walking or turning",
+  "not_checked": "frames between the five positions; repetition counts; exact camera angle",
+  "other_things_seen": [
+   "gym: a wall monitor above the performer shows changing pictures of a gym; the skeleton in the two visualizations viewed is drawn on the performer, not on the monitor",
+   "home: the hand weights look like handle-shaped grips, not round dumbbells (weight as stated by the author: about 1 kg)"
+  ]
+ },
+ "side_toward_camera": {
+  "how": "estimate from MediaPipe: mean depth of left vs right shoulder and mean visibility of left vs right arm joints",
+  "side_clips_with_left_side_nearer": 10,
+  "diagonal_clips_with_left_shoulder_nearer": 10,
+  "of_each": 10,
+  "note": "the shooting guide asked for the left side toward the camera, the majority case in the training data"
+ },
+ "official_R_S42_wrong_window_detail": [
+  {
+   "start_s": 31.0,
+   "end_s": 33.0,
+   "p_squat": 0.542,
+   "p_press": 0.446
+  },
+  {
+   "start_s": 32.0,
+   "end_s": 34.0,
+   "p_squat": 0.897,
+   "p_press": 0.097
+  },
+  {
+   "start_s": 41.0,
+   "end_s": 43.0,
+   "p_squat": 0.53,
+   "p_press": 0.447
+  }
+ ],
+ "official_R_S42_wrong_window_note": "side information from the visualization of that clip: mean wrist height stayed between 0.85 and 1.31 during 32-34 s, while in the other 2-second stretches it reached about 1.5-1.7 (the arms did not go fully overhead in that stretch). Wrist height is not an input of R."
+}

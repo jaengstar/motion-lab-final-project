@@ -1,0 +1,6 @@
+﻿model,stable_errors,closer_to_predicted_class,share
+K1,35,16,0.457143
+R,31,14,0.451613
+G,34,12,0.352941
+H,28,11,0.392857
+C,27,11,0.407407

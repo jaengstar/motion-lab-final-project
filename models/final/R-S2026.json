@@ -1,0 +1,32 @@
+{
+  "adam_updates": 6016,
+  "batches_per_epoch": 752,
+  "bytes": 1558152,
+  "checkpoint": "R-S2026.pt",
+  "dev_fit_video_accuracy": 1.0,
+  "dev_fit_window_accuracy": 0.9869449526026942,
+  "devpred_sha256": "feb7b85c2990a5e2652a7237ea6c050087e18aaac65009d734f2aaaa57ed1a92",
+  "end": "2026-12-07T15:05:39.982683+09:00",
+  "history_sha256": "166a0a80778016b7f227d38a04e91c996e9555816c63a61183d311b054a81d1a",
+  "key": {
+    "code": "a3b347d6327d7ff4466256a683ad6e9d9d9bb4424fa14120ee9a40a7c7009185",
+    "config": "0b769c2670580941d90efa28d1d3517e1b96b367f50f4b27767b029d6d6b87f4",
+    "epochs": 8,
+    "epochs_config": "da5eba8975fe5bed0117ead5cdc2bed6d110c04c670ef42d7ad9250909732a85",
+    "input": "raw",
+    "ledger": "ef2564e9a5fb65316cab9869228b926bdeb970982ffa3a65e64cfee111b22c55",
+    "model": "R",
+    "numpy": "1.26.4",
+    "python": "3.9.23",
+    "seed": 2026,
+    "torch": "2.2.2"
+  },
+  "last_loss": 0.05104474273911661,
+  "note": "dev_fit_* are on training data (all development videos); not an independent evaluation",
+  "parameters": 388804,
+  "sha256": "642839f7c210059456416a0eb3515086242a7c4f2d141f2503d4b47b650b57c7",
+  "start": "2026-12-07T15:04:58.123070+09:00",
+  "train_seconds": 39.302385203,
+  "videos": 468,
+  "windows": 12026
+}

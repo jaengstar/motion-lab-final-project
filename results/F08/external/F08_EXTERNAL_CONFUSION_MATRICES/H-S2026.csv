@@ -1,0 +1,5 @@
+﻿true,pred_Squat,pred_Curl,pred_Press,pred_Ext,pred_none,row_total
+Squat,3,0,0,0,0,3
+Curl,0,3,0,0,0,3
+Press,0,0,3,0,0,3
+Ext,0,0,0,3,0,3

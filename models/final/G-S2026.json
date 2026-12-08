@@ -1,0 +1,32 @@
+{
+  "adam_updates": 18048,
+  "batches_per_epoch": 752,
+  "bytes": 191112,
+  "checkpoint": "G-S2026.pt",
+  "dev_fit_video_accuracy": 0.9829059829059829,
+  "dev_fit_window_accuracy": 0.9615832363213038,
+  "devpred_sha256": "809b05015b379a2d6eb12d683361f7c113b9189a29ed1c9c17664d4e38ec30f1",
+  "end": "2026-12-07T15:06:33.763993+09:00",
+  "history_sha256": "b16423f02bd67c5649a824e4e3265cb887319f5a7dc7c29fc58763bf4b19941e",
+  "key": {
+    "code": "a3b347d6327d7ff4466256a683ad6e9d9d9bb4424fa14120ee9a40a7c7009185",
+    "config": "0b769c2670580941d90efa28d1d3517e1b96b367f50f4b27767b029d6d6b87f4",
+    "epochs": 24,
+    "epochs_config": "da5eba8975fe5bed0117ead5cdc2bed6d110c04c670ef42d7ad9250909732a85",
+    "input": "geo",
+    "ledger": "ef2564e9a5fb65316cab9869228b926bdeb970982ffa3a65e64cfee111b22c55",
+    "model": "G",
+    "numpy": "1.26.4",
+    "python": "3.9.23",
+    "seed": 2026,
+    "torch": "2.2.2"
+  },
+  "last_loss": 0.1172024997091548,
+  "note": "dev_fit_* are on training data (all development videos); not an independent evaluation",
+  "parameters": 47044,
+  "sha256": "b6394a61431b3218603832b90db3006e90f5d0dd23e090c7ca4dd76c1176bacd",
+  "start": "2026-12-07T15:05:35.530784+09:00",
+  "train_seconds": 56.354212849,
+  "videos": 468,
+  "windows": 12026
+}

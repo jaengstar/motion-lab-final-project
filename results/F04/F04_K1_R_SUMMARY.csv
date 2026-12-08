@@ -1,0 +1,3 @@
+﻿model,role,params,macro_f1_mean,macro_f1_sd,macro_f1_min,macro_f1_max,accuracy_mean,correct_mean,no_prediction_max,group_accuracy_mean,window_accuracy_mean,window_macro_f1_mean,recall_Squat_mean,recall_Curl_mean,recall_Press_mean,recall_Ext_mean,f1_Squat_mean,f1_Curl_mean,f1_Press_mean,f1_Ext_mean,macro_f1_per_100k_params,train_seconds_total
+K1,baseline,388804,0.920155,0.014802,0.911456,0.937246,0.92094,431.0,0,0.916592,0.902378,0.900333,0.968927,0.988604,0.864307,0.861111,0.932269,0.98299,0.881361,0.883999,0.236663,1112.456324
+R,candidate,388804,0.929011,0.021244,0.911963,0.95281,0.929487,435.0,0,0.925829,0.907949,0.906092,0.963277,0.988604,0.899705,0.866667,0.929413,0.983024,0.899733,0.903872,0.238941,740.307326

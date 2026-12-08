@@ -1,0 +1,71 @@
+{
+  "selection": {
+    "candidates": {
+      "R": {
+        "eligible": true,
+        "conditions": {
+          "technical_checks": true
+        }
+      },
+      "G": {
+        "eligible": false,
+        "conditions": {
+          "1_mean_drop_le_1pp": true,
+          "2_seeds_drop_le_1pp_ge2": true,
+          "3_class_recall_drop_le_3pp": false,
+          "4_no_prediction_le_R": true,
+          "5_technical_checks": true
+        },
+        "mean_diff_vs_R": -0.008264859817304626,
+        "seed_diff_vs_R": {
+          "42": 0.0259540976022401,
+          "123": -0.04463012215027795,
+          "2026": -0.006118554903876028
+        },
+        "class_recall_diff_vs_R": {
+          "Squat": -0.05932203389830504,
+          "Curl": 0.008547008547008517,
+          "Press": -0.005899705014749346,
+          "Ext": 0.022222222222222143
+        }
+      },
+      "H": {
+        "eligible": false,
+        "conditions": {
+          "1_mean_gain_ge_1pp_vs_R_and_C": false,
+          "2_same_seeds_ge2": false,
+          "3_class_recall_drop_le_3pp": true,
+          "4_no_prediction_le_R": true,
+          "5_technical_checks": true
+        },
+        "mean_diff_vs_R": 0.006307514224763722,
+        "mean_diff_vs_C": 0.0034570590319272787,
+        "seed_diff_vs_R": {
+          "42": 0.027741602369540597,
+          "123": -0.024042254561530862,
+          "2026": 0.015223194866281098
+        },
+        "seed_diff_vs_C": {
+          "42": 0.013050293601928109,
+          "123": -0.00019988301411799636,
+          "2026": -0.0024792334920286097
+        },
+        "class_recall_diff_vs_R": {
+          "Squat": 0.0028248587570621764,
+          "Curl": 0.008547008547008517,
+          "Press": 0.008849557522123797,
+          "Ext": 0.005555555555555536
+        }
+      }
+    },
+    "eligible": [
+      "R"
+    ],
+    "best_mean": 0.9290106555459499,
+    "within_1pp": [
+      "R"
+    ],
+    "preview_choice": "R",
+    "note": "development OOF preview under the frozen F02 rule; not a significance or equivalence test; final decision is F06 (GPT approval)"
+  }
+}

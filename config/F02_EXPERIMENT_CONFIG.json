@@ -1,0 +1,68 @@
+{
+  "name": "FINAL_ABD A+B'+D' development comparison",
+  "prereg_docs": ["docs/F02_PREREG.md", "docs/F02_FEATURE_SPEC.md", "docs/F02_SELECTION_PROTOCOL.md", "docs/F02_TEST_PROTOCOL.md"],
+  "data": {
+    "ledger": "data/development.csv",
+    "ledger_sha256": "ef2564e9a5fb65316cab9869228b926bdeb970982ffa3a65e64cfee111b22c55",
+    "cache_dir": "data/dev",
+    "cache_hash_column": "cache",
+    "videos": 468, "groups": 17, "windows": 12026,
+    "split_columns": ["g1", "g2", "g3", "g4"],
+    "split_key_sha256_fp05": "7ecc6014389f57aa4f2667463bfed39e5d92ab577224d6873406c768a15fd4fe",
+    "roles": ["train", "val", "oof"],
+    "forbidden_paths": ["sealed_test", "locked", "holdout"]
+  },
+  "classes": ["squat", "bicep_curl", "shoulder", "tricep"],
+  "fps": 15, "window": 30, "stride": 15, "interpolation": false,
+  "coordinates": "MediaPipe Pose 0.10.21 model_complexity 2 world landmarks (x,-y,z) meters, existing extraction, no re-extraction",
+  "training": {
+    "optimizer": "Adam", "lr": 0.001, "betas": [0.9, 0.999], "batch": 16, "epochs": 30,
+    "loss": "CrossEntropyLoss(mean)", "class_weights": null, "augmentation": false, "standardization": false,
+    "seeds": [42, 123, 2026],
+    "determinism": ["random.seed", "np.random.seed", "torch.manual_seed", "torch.set_num_threads(1)", "torch.use_deterministic_algorithms(True)"],
+    "shuffle_generator": "sha256(json.dumps([seed, epoch]))[:8] big-endian",
+    "num_workers": 0, "device": "cpu",
+    "checkpoint": "first maximal internal-validation video macro-F1 (v > best), per fold",
+    "saved_per_epoch": ["train_loss", "val_loss", "val_macro_f1", "val_accuracy", "train_seconds", "val_seconds"]
+  },
+  "models": {
+    "K1": {"input": "e02", "frame_dim": 99, "hidden": [128, 64], "expected_params": 388804, "role": "baseline"},
+    "R":  {"input": "raw", "frame_dim": 99, "hidden": [128, 64], "expected_params": 388804, "role": "candidate"},
+    "G":  {"input": "geo", "frame_dim": 10, "hidden": [128, 64], "expected_params": 47044, "role": "candidate"},
+    "H":  {"input": "raw+geo", "frame_dim": 109, "hidden": [128, 64], "expected_params": 427204, "role": "candidate"},
+    "C":  {"input": "raw", "frame_dim": 99, "hidden": [141, 64], "expected_params": 428259, "role": "capacity_control"}
+  },
+  "geometry": {
+    "angles": [[11,13,15],[12,14,16],[13,11,23],[14,12,24],[11,23,25],[12,24,26],[23,25,27],[24,26,28]],
+    "wrist_height": [15, 16],
+    "angle_formula": "arccos(clip(cos,-1,1))/pi",
+    "height_formula": "dot(W-P, S-P)/||S-P||^2, P=mid(23,24), S=mid(11,12)",
+    "compute_dtype": "float64", "store_dtype": "float32",
+    "degenerate_eps_m": 1e-6,
+    "dev_invalid_policy": "stop and report",
+    "test_invalid_policy": "exclude window for G/H, count, keep video denominator"
+  },
+  "metrics": {
+    "primary": "video macro-F1 over 468 pooled OOF videos per seed, mean of 3 seeds",
+    "video_rule": "mean window softmax argmax; no window -> no prediction (wrong)",
+    "bootstrap": {"unit": "connected group", "reps": 10000, "seed": 404, "method": "FP-05 paired"}
+  },
+  "selection": {
+    "candidates": ["R", "G", "H"],
+    "G_mean_drop_max": 0.01, "G_seed_drop_max": 0.01, "min_seeds": 2,
+    "H_gain_min_vs_R_and_C": 0.01,
+    "class_recall_drop_max": 0.03,
+    "no_prediction": "<= R per seed",
+    "tie_band": 0.01, "tie_break": "fewest parameters"
+  },
+  "f04_reproduction": {
+    "reference": "motion-lab-v4.0/fp06/internal/runs/K1-*, K2-* (read only)",
+    "environment_note": "torch 2.2.2 libtorch_cpu/libtorch/libc10/libiomp5 sha256 identical between FP-06 anaconda env and FINAL_ABD .venv",
+    "expected": "bit-exact",
+    "exact_required": ["video id sets per role", "window id lists and order", "train/val/oof video and window counts", "selected epoch", "per-epoch val macro-F1", "OOF video predictions", "confusion matrices", "accuracy, macro-F1, class recall"],
+    "float_tolerance": {"train_loss_abs": 1e-9, "window_prob_abs": 1e-6, "video_prob_abs": 1e-6, "weights": "torch.equal expected; max abs <= 1e-6 accepted as environment if predictions identical"},
+    "difference_classes": ["storage_format", "environment", "runner", "real_computation"],
+    "stop_if": "any prediction, selected epoch or metric differs without an identified storage/environment cause"
+  },
+  "runs": {"F04": ["K1", "R"], "F05": ["G", "H", "C"], "folds": [1, 2, 3, 4], "total": 60}
+}

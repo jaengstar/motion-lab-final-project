@@ -1,0 +1,32 @@
+{
+  "adam_updates": 15040,
+  "batches_per_epoch": 752,
+  "bytes": 1558142,
+  "checkpoint": "K1-S42.pt",
+  "dev_fit_video_accuracy": 1.0,
+  "dev_fit_window_accuracy": 0.9859471145850657,
+  "devpred_sha256": "36559a7219c1b1e9780325a4012862b327d2c646bb1898e1b3bb95fcb6d65344",
+  "end": "2026-12-07T15:06:16.857739+09:00",
+  "history_sha256": "42e188a1efbe70e26a373ccaaf4367a2b88b0d3a81d628bf440cab1213937607",
+  "key": {
+    "code": "a3b347d6327d7ff4466256a683ad6e9d9d9bb4424fa14120ee9a40a7c7009185",
+    "config": "0b769c2670580941d90efa28d1d3517e1b96b367f50f4b27767b029d6d6b87f4",
+    "epochs": 20,
+    "epochs_config": "da5eba8975fe5bed0117ead5cdc2bed6d110c04c670ef42d7ad9250909732a85",
+    "input": "e02",
+    "ledger": "ef2564e9a5fb65316cab9869228b926bdeb970982ffa3a65e64cfee111b22c55",
+    "model": "K1",
+    "numpy": "1.26.4",
+    "python": "3.9.23",
+    "seed": 42,
+    "torch": "2.2.2"
+  },
+  "last_loss": 0.03712869313798404,
+  "note": "dev_fit_* are on training data (all development videos); not an independent evaluation",
+  "parameters": 388804,
+  "sha256": "3a67c63d9e6c9571e3314346a6143ec59199ab27a9c867b83297bdc3e61dc354",
+  "start": "2026-12-07T15:04:23.482074+09:00",
+  "train_seconds": 110.614065118,
+  "videos": 468,
+  "windows": 12026
+}

@@ -1,0 +1,2 @@
+﻿model,seed,n,correct,accuracy,macro_f1,no_prediction,f1_Squat,f1_Curl,f1_Press,f1_Ext,support_Squat,support_Curl,support_Press,support_Ext
+R,42,30,30,1.0,1.0,0,1.0,1.0,1.0,1.0,6,6,12,6
