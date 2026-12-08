@@ -137,7 +137,7 @@ class Models(unittest.TestCase):
         np.testing.assert_array_equal(np.array(got_pred), pred)
         np.testing.assert_allclose(np.array(got_prob), prob, atol=1e-6)
         same = bool(np.array_equal(np.array(got_prob), prob))
-        print("\n    R-S42 개발 예측: 468편 판정 일치, 확률은 %s" % ("비트 단위로 같음" if same else "1e-6 안에서 같음"))
+        print("\n    R-S42 개발 예측: 468편 판정 일치, 확률은 %s" % ("완전히 같음" if same else "차이가 0.000001보다 작음 (창을 묶는 크기가 학습 때와 달라서 생기는 차이)"))
 
 
 class Repository(unittest.TestCase):
