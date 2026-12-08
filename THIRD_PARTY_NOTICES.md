@@ -19,7 +19,11 @@ CC BY 4.0 전문: https://creativecommons.org/licenses/by/4.0/
 | MediaPipe 0.10.21 (Google) | Apache License 2.0 | 들어 있지 않다. `requirements.txt`로 설치한다 |
 | Pose Heavy 모델 파일 `pose_landmark_heavy.tflite` | 모델 카드에는 Apache 2.0으로 적혀 있다. 파일 자체의 재배포 조건은 따로 확인하지 못했다 | **들어 있지 않다.** `python -m abd.video --fetch-heavy`를 실행하면 MediaPipe가 공식 주소에서 받는다 |
 
-`abd/visualize.py`의 골격 연결선 목록은 MediaPipe의 `POSE_CONNECTIONS`를 옮겨 적은 것이다.
+`abd/visualize.py`의 골격 연결선 목록(관절 번호 쌍 35개)은 MediaPipe의 `mediapipe/python/solutions/pose_connections.py`에 있는 `POSE_CONNECTIONS`를 옮겨 적은 것이다.
+
+- 원본의 표기: Copyright 2021 The MediaPipe Authors. Licensed under the Apache License, Version 2.0.
+- 옮기면서 바꾼 것: 파이썬 `frozenset`을 튜플 목록으로 적었다. 연결선 자체는 같다.
+- Apache License 2.0 전문: `licenses/MEDIAPIPE_LICENSE.txt` (MediaPipe 0.10.21 배포본에 들어 있는 라이선스 파일을 그대로 복사했다)
 
 ## 3. 라이브러리
 
@@ -43,4 +47,4 @@ CC BY 4.0 전문: https://creativecommons.org/licenses/by/4.0/
 
 ## 5. 이 저장소의 코드
 
-이 저장소의 코드는 과제 제출과 채점을 위해 공개한다. 별도의 오픈소스 라이선스는 붙이지 않았다.
+이 저장소의 코드는 과제 제출과 채점을 위해 공개한다. 별도의 오픈소스 라이선스는 붙이지 않았다. 붙일지는 작성자가 정한다.
