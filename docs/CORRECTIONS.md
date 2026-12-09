@@ -80,5 +80,6 @@
 | F02 ~ F08 (단계 이름), `F02_PREREG_RECORD.md` | 연구 단계와 사전 등록 파일의 해시 기록 | 이 문서 2.2절 |
 | `F06_AUDIT_ADDENDUM.md` | 독립 검수 뒤의 정정 기록 | 이 문서 1절 |
 | `config/F07_APPROVAL.json`, `results/restricted/F07/…` | 공식 평가 영상의 봉인 기록과 영상별 좌표·예측 | 공개하지 않는다. 집계만 `results/F07/official/` |
+| `FINAL_ABD/.venv`, 기존 `runs/R-*` (`F11_PREREG_EXP5.md`, `F11_RESULT.md`) | 실험 5를 실행한 연구용 저장소의 가상환경과, 그때 이미 있던 R 12런 | 가상환경은 README 1절. R 12런은 README 3절의 `abd.run` 명령으로 만들 수 있고, 연구용 런과 비트 단위로 같다(README 7절) |
 
 커밋 번호(예: `9167484`)는 연구용 저장소의 것이다. 이 저장소의 Git 이력에는 없다.
