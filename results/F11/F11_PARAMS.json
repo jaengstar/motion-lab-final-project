@@ -1,0 +1,17 @@
+{
+ "cnn": 346244,
+ "r": 388804,
+ "ratio": 0.8905361055956215,
+ "layers": {
+  "conv.0.weight": 79200,
+  "conv.0.bias": 160,
+  "conv.2.weight": 128000,
+  "conv.2.bias": 160,
+  "conv.4.weight": 128000,
+  "conv.4.bias": 160,
+  "head.0.weight": 10240,
+  "head.0.bias": 64,
+  "head.2.weight": 256,
+  "head.2.bias": 4
+ }
+}

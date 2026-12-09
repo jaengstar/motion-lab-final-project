@@ -1,0 +1,7 @@
+﻿model,view,videos,accuracy_mean,macro_f1_mean,press_ext_3seeds
+R,front,166,0.965863,0.96589,6
+R,diagonal,163,0.93865,0.938775,21
+R,side,139,0.8753,0.872339,20
+CNN,front,166,0.975904,0.975963,4
+CNN,diagonal,163,0.93047,0.930459,15
+CNN,side,139,0.880096,0.876641,19

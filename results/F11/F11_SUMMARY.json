@@ -1,0 +1,128 @@
+{
+ "prereg": "docs/F11_PREREG_EXP5.md",
+ "final_model_unchanged": "R-S42",
+ "parameters": {
+  "R": 388804,
+  "CNN": 346244,
+  "ratio": 0.8905361055956215
+ },
+ "E5_1": {
+  "press_ext_R": 47,
+  "press_ext_CNN": 38,
+  "seeds_with_fewer": 3,
+  "verdict": "변화가 작아 판단 보류",
+  "ext_to_press": [
+   29,
+   24
+  ],
+  "press_to_ext": [
+   18,
+   14
+  ],
+  "diff_ci95": [
+   -22.0,
+   3.0
+  ]
+ },
+ "E5_2": {
+  "recall": [
+   {
+    "cls": "Squat",
+    "recall_R": 0.963276836158192,
+    "recall_CNN": 0.9689265536723163,
+    "diff_pp": 0.5649717514124242,
+    "drop_over_3pp": false
+   },
+   {
+    "cls": "Curl",
+    "recall_R": 0.9886039886039887,
+    "recall_CNN": 0.9971509971509972,
+    "diff_pp": 0.8547008547008517,
+    "drop_over_3pp": false
+   },
+   {
+    "cls": "Press",
+    "recall_R": 0.8997050147492626,
+    "recall_CNN": 0.8967551622418878,
+    "diff_pp": -0.2949852507374784,
+    "drop_over_3pp": false
+   },
+   {
+    "cls": "Ext",
+    "recall_R": 0.8666666666666667,
+    "recall_CNN": 0.8638888888888889,
+    "diff_pp": -0.2777777777777768,
+    "drop_over_3pp": false
+   }
+  ],
+  "any_drop_over_3pp": false
+ },
+ "E5_3": {
+  "macro_f1_R": 0.9290106555459499,
+  "macro_f1_CNN": 0.9312079192945321,
+  "diff": 0.002197263748582127,
+  "ci95": [
+   -0.010164884977470015,
+   0.012294410990723198
+  ],
+  "verdict": "차이가 분명하지 않다"
+ },
+ "errors_3seeds": {
+  "R": 99,
+  "CNN": 96
+ },
+ "accuracy": {
+  "R": 0.9294871794871794,
+  "CNN": 0.9316239316239315
+ },
+ "views": [
+  {
+   "model": "R",
+   "view": "front",
+   "videos": 166,
+   "accuracy_mean": 0.9658634538152611,
+   "macro_f1_mean": 0.9658903896431154,
+   "press_ext_3seeds": 6
+  },
+  {
+   "model": "R",
+   "view": "diagonal",
+   "videos": 163,
+   "accuracy_mean": 0.9386503067484663,
+   "macro_f1_mean": 0.9387748271075296,
+   "press_ext_3seeds": 21
+  },
+  {
+   "model": "R",
+   "view": "side",
+   "videos": 139,
+   "accuracy_mean": 0.8752997601918465,
+   "macro_f1_mean": 0.8723394421172141,
+   "press_ext_3seeds": 20
+  },
+  {
+   "model": "CNN",
+   "view": "front",
+   "videos": 166,
+   "accuracy_mean": 0.9759036144578314,
+   "macro_f1_mean": 0.9759628782857604,
+   "press_ext_3seeds": 4
+  },
+  {
+   "model": "CNN",
+   "view": "diagonal",
+   "videos": 163,
+   "accuracy_mean": 0.9304703476482618,
+   "macro_f1_mean": 0.930459338211092,
+   "press_ext_3seeds": 15
+  },
+  {
+   "model": "CNN",
+   "view": "side",
+   "videos": 139,
+   "accuracy_mean": 0.8800959232613909,
+   "macro_f1_mean": 0.8766414205783964,
+   "press_ext_3seeds": 19
+  }
+ ]
+}

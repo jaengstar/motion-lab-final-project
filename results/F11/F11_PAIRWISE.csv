@@ -1,0 +1,2 @@
+﻿pair,macro_f1_diff_mean,macro_f1_ci95_lo,macro_f1_ci95_hi,accuracy_diff_mean,accuracy_ci95_lo,accuracy_ci95_hi,press_ext_R,press_ext_CNN,press_ext_diff,press_ext_diff_ci95_lo,press_ext_diff_ci95_hi,seeds_with_fewer_press_ext,reps,boot_seed,groups
+CNN-R,0.002197,-0.010165,0.012294,0.002137,-0.010046,0.012019,47,38,-9,-22.0,3.0,3,10000,404,17

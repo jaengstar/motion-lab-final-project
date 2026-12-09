@@ -1,0 +1,22 @@
+{
+ "selected.pt_epoch_equal": true,
+ "selected.pt_tensors_equal": true,
+ "selected.pt_key_diff": [
+  "code"
+ ],
+ "final.pt_epoch_equal": true,
+ "final.pt_tensors_equal": true,
+ "final.pt_key_diff": [
+  "code"
+ ],
+ "history_equal_excl_time": true,
+ "best_epoch": [
+  30,
+  30
+ ],
+ "oof_rows_equal": true,
+ "oof_video_metrics_equal": true,
+ "windows_npz_equal": true,
+ "validation_equal_excl_time": true,
+ "bit_identical": true
+}

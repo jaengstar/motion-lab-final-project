@@ -16,3 +16,6 @@ __pycache__/
 results/restricted/
 runs/
 repro_check/
+
+# 실험 5 (tools/f11_exp5.py) 의 런 폴더
+runs_f11/

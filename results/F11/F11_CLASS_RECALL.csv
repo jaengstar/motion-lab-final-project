@@ -1,0 +1,5 @@
+﻿cls,recall_R,recall_CNN,diff_pp,drop_over_3pp
+Squat,0.963277,0.968927,0.564972,False
+Curl,0.988604,0.997151,0.854701,False
+Press,0.899705,0.896755,-0.294985,False
+Ext,0.866667,0.863889,-0.277778,False
